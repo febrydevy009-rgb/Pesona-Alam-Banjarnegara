@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: lightblue;
+	opacity :;
+}
+
+header {
+    background-color: #white;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: lightblue;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+img {
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #white;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
